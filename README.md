@@ -1,16 +1,41 @@
-## Hi there 👋
 
-<!--
-**AksaiJ/AksaiJ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm Akshay 👋
 
-Here are some ideas to get you started:
+### Java Full Stack Developer | Software Engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building practical applications and exploring how software systems work.
+
+Currently focused on strengthening my skills in backend development, full-stack engineering, and building maintainable applications.
+
+## 🛠️ Technologies & Tools
+
+**Backend**
+- Java
+- Spring Boot
+- Hibernate
+
+**Frontend**
+- Angular
+- JavaScript
+- HTML5
+- CSS3
+
+**Database & Tools**
+- MySQL
+- Git & GitHub
+- REST APIs
+
+## 🚀 Featured Projects
+
+### EstateSync
+A Customer Relationship Management portal for real estate businesses.
+
+[View Project](https://github.com/AksaiJ/estatesync)
+
+## 🤝 Connect With Me
+
+- LinkedIn: [Akshay Jadhavar](https://www.linkedin.com/in/akshayjadhavar/)
+
+---
+
+*Always learning. Always building.*
